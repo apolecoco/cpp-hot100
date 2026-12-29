@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build current cpp",
+      "type": "shell",
+      "command": "mkdir -p build && g++ -std=c++17 -O0 -g -Wall -Wextra -fsanitize=address,undefined ${file} -o build/${fileBasenameNoExtension}",
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": ["$gcc"],
+      "group": {"kind": "build", "isDefault": true}
+    }
+  ]
+}
